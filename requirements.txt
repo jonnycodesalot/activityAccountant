@@ -5,3 +5,4 @@ google-auth-httplib2
 google-auth-oauthlib
 xlsxwriter
 pytz
+requests=2.32.5
